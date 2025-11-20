@@ -35,3 +35,24 @@ def main():
         calculator()
     else:
         print("Invalid choice")
+def goodbye(name):
+    return f"Goodbye, {name}! Have a great day!"
+
+# Обновляем main функцию (добавляем в варианты выбора):
+def main():
+    print("Choose mode:")
+    print("1 - Hello")
+    print("2 - Calculator") 
+    print("3 - Goodbye")
+    choice = input("Enter choice (1, 2 or 3): ")
+    
+    if choice == "1":
+        name = input("What's your name? ")
+        print(hello(name))
+    elif choice == "2":
+        calculator()
+    elif choice == "3":
+        name = input("What's your name? ")
+        print(goodbye(name))
+    else:
+        print("Invalid choice")
